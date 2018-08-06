@@ -2,7 +2,7 @@ The _ArrayList_ size increases dynamically because whenever the _ArrayList_ clas
 
 Let's see how _ArrayList_ size increases dynamically in detail.
 ## How ArrayList Grows Dynamically?
-As we know that _Array_ is fixed length data structure and once it is created , we can't change it's size but in case  ArrayList re-size itself when gets full depending upon capacity and load factor.
+As we know that _Array_ is fixed length data structure and once it is created , we can't change it's size but ArrayList re-size itself when gets full depending upon capacity and load factor.
 
 Basically the ArrayList is resizable-array implementation of the _List_ interface. Implements all optional list operations, and permits all elements, including null.
 
