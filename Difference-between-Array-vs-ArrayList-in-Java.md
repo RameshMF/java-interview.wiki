@@ -9,6 +9,21 @@ We can not use Generics along with Array, as Array instance knows about what kin
 | Array can be multi dimensional|ArrayList is always single dimensional|
 | Use Array, when you know that the size is fixed|Use ArrayList, when you don't know about the size of elements|
 
+1.  _Array_ is a fixed length data structure that is you can not change length of Array once created in Java where as ArrayList is a variable length Collection class that is _ArrayList_ re-size itself when gets full depending upon capacity and load factor.
+
+2. We can not use _Generics_ along with Array, as Array instance knows about what kind of type it can hold and throws ArrayStoreException, if you try to store type which is not convertible into type of _Array_. _ArrayList_ allows you to use Generics to ensure type-safety.
+
+3. _Array_ can contain both primitive data types as well as objects of a class depending on the definition of the array where as _ArrayList_ only supports object entries, not the primitive data types.
+
+4.  Java provides _add()_ method to insert element into _ArrayList_ and we can use assignment operator to store element into _Array_.
+
+5. When creating Array object, its mandatory to provide size of Array but when creating _ArrayList_ object, no need to pass the size, if size is not passed then _ArrayList_ internally initialized with default size of 10.
+
+6. Array can be multi dimensional but _ArrayList_ is always single dimensional.
+
+7. Use Array, when you know that the size is fixe and use _ArrayList_, when you don't know about the size of elements.
+
+
 Let's understand more about  Array and ArrayList with examples.
 
 ## Performance of Array and ArrayList 
