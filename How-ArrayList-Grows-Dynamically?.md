@@ -1,4 +1,4 @@
-The _ArrayList_ size increases dynamically because the _ArrayList_ class is creating a new array of bigger size and copies all the elements from the old array to the new array. And now it is using the new array’s reference for its internal usage. As the old array is no longer in use, it will be garbage collected in the next garbage collection.
+The _ArrayList_ size increases dynamically because whenever the _ArrayList_ class requires to re size then it is creating a new array of bigger size and copies all the elements from the old array to the new array. And now it is using the new array’s reference for its internal usage. As the old array is no longer in use, it will be garbage collected in the next garbage collection.
 
 Let's see how _ArrayList_ size increases dynamically in detail.
 ## How ArrayList Grows Dynamically?
