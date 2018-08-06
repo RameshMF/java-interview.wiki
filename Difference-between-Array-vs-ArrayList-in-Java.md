@@ -21,7 +21,7 @@ ArrayList is internally backed by Array during resizing  as it calls the native 
 
 adding an element or retrieving an element from the array or arraylist object has almost same  performance , as for ArrayList object these operations  run in constant time.
 
-Array and ArrayList Example
+## Array and ArrayList Example
 
 ```java
 public class ArrayArrayListExample {
@@ -52,3 +52,13 @@ public class ArrayArrayListExample {
  }
 }
 ```
+
+## Similarities Between Array and ArrayList
+
+1. add and get method : Performance of Array and ArrayList are similar for the add and get operations .Both operations runs in constant time.
+
+2. Duplicate elements : Both array and arraylist can contain duplicate elements.
+
+3. Null Values : Both can store null values and uses index to refer to their elements.
+
+4. Unordered :  Both does not guarantee ordered  elements.
