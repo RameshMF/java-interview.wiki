@@ -7,6 +7,9 @@ We can not use Generics along with Array, as Array instance knows about what kin
 | Its mandatory to provide size of Array  | We can create ArrayList with default size of 10 |
 | Each array object has the length variable which returns the length of the array|Length of the ArrayList is provided by the size() method|
 | Array can be multi dimensional|ArrayList is always single dimensional|
+| Use Array, when you know that the size is fixed|Use ArrayList, when you don't know about the size of elements|
+
+Let's understand more about  Array and ArrayList with examples.
 
 ## Performance of Array and ArrayList 
 
@@ -26,39 +29,49 @@ adding an element or retrieving an element from the array or arraylist object ha
 ```java
 public class ArrayArrayListExample {
     
-    public static void main(String[] args) { 
- 
-        // ArrayList Example   
-  
-        ArrayList<String> arrlistobj = new ArrayList<String>();
-        arrlistobj.add("Alive is awesome");
-        arrlistobj.add("Love yourself");
-        Iterator it = arrlistobj.iterator();
-        System.out.print("ArrayList object output :");  
-        while(it.hasNext())         
-        System.out.print(it.next() + " ");            
-          
-         
-        // Array Example
- 
-        String[] arrayobj = new String[3];
-        arrayobj[0]= "Love yourself";  
-        arrayobj[1]= "Alive is awesome";
-        arrayobj[2]= "Be in Present"; 
-        System.out.print("Array object output :");
-        for(int i=0; i < arrayobj.length ;i++)
-        System.out.print(arrayobj[i] + " ");   
- 
- }
+    public static void main(String[] args) {
+        // Creating an ArrayList of String using
+    	List<String> animals = new ArrayList<>();
+        // Adding new elements to the ArrayList
+        animals.add("Lion");
+        animals.add("Tiger");
+        animals.add("Cat");
+        animals.add("Dog");
+        System.out.println(animals);
+        
+        String[] arrayOfAnimals = new String[4];
+        System.out.println(arrayOfAnimals.length);
+        arrayOfAnimals[0] = "Lion";
+        arrayOfAnimals[1] = "Tiger";
+        arrayOfAnimals[2] = "Cat";
+        arrayOfAnimals[3] = "Dog";
+        for (String string : arrayOfAnimals) {
+        	System.out.println(string);
+        }
+        
+    }
 }
 ```
+Output:
+```java
+[Lion, Tiger, Cat, Dog]
+4
+Lion
+Tiger
+Cat
+Dog
+```
+## When can I use Arrays and ArrayList?
+Arrays can be used when you have a fixed number of elements to work on and you’re sure this number is never going to change. Arrays also offer a neat way of storing data in multiple rows and columns (multi-dimensional arrays).
+
+But even with that, you can still simultaneously enjoy the strength of an Array and the strength of an _ArrayList_ because Java allows you to convert from an Array to an _ArrayList_ and vice-versa.To convert from an ArrayList to an Array, use the _toArray()_ method. To convert from an Array to an _ArrayList_, use the _Array.asList()_ method.
 
 ## Similarities Between Array and ArrayList
 
-1. add and get method : Performance of Array and ArrayList are similar for the add and get operations .Both operations runs in constant time.
+1. _add and get method :_ Performance of Array and ArrayList are similar for the add and get operations .Both operations runs in constant time.
 
-2. Duplicate elements : Both array and arraylist can contain duplicate elements.
+2. _Duplicate elements :_ Both array and arraylist can contain duplicate elements.
 
-3. Null Values : Both can store null values and uses index to refer to their elements.
+3. _Null Values :_ Both can store null values and uses index to refer to their elements.
 
-4. Unordered :  Both does not guarantee ordered  elements.
+4. _Unordered :_  Both does not guarantee ordered  elements.
