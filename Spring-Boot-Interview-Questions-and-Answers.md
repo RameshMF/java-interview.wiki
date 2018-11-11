@@ -16,6 +16,13 @@ Spring Boot automatically configures required classes depending on the libraries
 1. It provides lots of plugins to develop and test Spring Boot Applications very easily using Build Tools like Maven and Gradle
 1. It provides lots of plugins to work with embedded and in-memory Databases very easily.
 
+## Spring Boot Features
+1. Create stand-alone Spring applications
+1. Embed Tomcat, Jetty or Undertow directly (no need to deploy WAR files)
+1. Provide opinionated 'starter' dependencies to simplify your build configuration
+1. Automatically configure Spring and 3rd party libraries whenever possible
+1. Provide production-ready features such as metrics, health checks, and externalized configuration
+1. Absolutely no code generation and no requirement for XML configuration
 ## 3. Why we need Spring Boot?
 Spring Framework aims to simplify J2EE Enterprise application development. Spring Boot Framework aims to simplify Spring Development.
 
