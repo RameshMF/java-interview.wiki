@@ -182,23 +182,17 @@ SOLID is one of the most popular sets of design principles in object-oriented so
 
 "A class should have only one reason to change". Every class should have a single responsibility, and that responsibility should be entirely encapsulated by the class. There should never be more than one reason for a class to change.
 
-The Single Responsibility Principle represents the “S” of the five SOLID Principles of object-oriented programming to write well-designed code that is more readable, maintainable, and easier to upgrade and modify.
-
 Read more about Single Responsibility Principle with an example at http://www.javaguides.net/2018/02/single-responsibility-principle.html
 
 ## What is the Open Closed Principle?
 
 Software entities like classes, modules, and functions should be open for extension but closed for modifications. 
 
-The Open Closed Principle represents the “O” of the five SOLID Principles of object-oriented programming to write well-designed code that is more readable, maintainable, and easier to upgrade and modify.
-
 Read more about Open Closed Principle with an example at http://www.javaguides.net/2018/02/open-closed-principle.html
 
 ## What is the Liskov Substitution Principle?
 
-Derived types must be completely substitutable for their base types.
-
-The Liskov Substitution Principle represents the “L” of the five SOLID Principles of object-oriented programming to write well-designed code that is more readable, maintainable, and easier to upgrade and modify.
+Derived types must be completely substitutable for their base types. 
 
 Read more about Liskov Substitution Principle with an example at http://www.javaguides.net/2018/02/liskov-substitution-principle.html
 
@@ -206,16 +200,11 @@ Read more about Liskov Substitution Principle with an example at http://www.java
 
 The Interface Segregation Principle states that clients should not be forced to implement interfaces they don't use. ISP splits interfaces that are very large into smaller and more specific ones so that clients will only have to know about the methods that are of interest to them.
 
-The Interface Segregation Principle represents the “I” of the five SOLID Principles of object-oriented programming to write well-designed code that is more readable, maintainable, and easier to upgrade and modify.
-
 Read more about Interface Segregation Principle with an example at http://www.javaguides.net/2018/02/interface-segregation-principle.html
 
-## What is Dependency Inversion Principle?
+## What is the Dependency Inversion Principle?
 
-High-level modules should not depend on low-level modules. Both should depend on abstractions.
-Abstractions should not depend on details. Details should depend on abstractions.
-
-The Dependency Inversion Principle represents the “D” of the five SOLID Principles of object-oriented programming to write well-designed code that is more readable, maintainable, and easier to upgrade and modify.
+Entities must depend on abstractions, not on concretions. It states that the high-level module must not depend on the low-level module, but they should depend on abstractions.
 
 Read more about Dependency Inversion Principle with an example at http://www.javaguides.net/2018/02/dependency-inversion-principle.html
 
