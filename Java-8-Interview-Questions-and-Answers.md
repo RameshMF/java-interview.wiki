@@ -3,6 +3,8 @@ Learn everything about Java 8 at http://www.javaguides.net/p/java-8.html
 
 I would like to share my experience with Java 8 interview questions. I have listed these most commonly asked interview questions and answers regarding Java 8 features and enhancement.
 
+Note that this article not only helps you to prepare for interviews but also help you to refresh your Java 8 knowledge with simple definition and examples.
+
 ## 1. What new features were added in Java 8?
 Java 8 ships with several new features but the most significant are the following:
 
